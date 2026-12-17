@@ -1,6 +1,6 @@
 {
  "_doc": "On the Ballot. Every figure is quoted from the Secretary of State's Quick Guide or the Legislative Analyst's analysis; nothing here is an endorsement. After election day, add `result` from the Secretary of State's certified or semi-official count with `asOf`.",
- "updated": "2026-11-04",
+ "updated": "2026-12-17",
  "electionDate": "2026-11-03",
  "measures": [
   {
@@ -16,9 +16,9 @@
    "why": "The $10 billion would fund a variety of state housing programs (Legislative Analyst): the state gap-financing layer most affordable rental projects depend on.",
    "result": {
     "passed": true,
-    "yes": "4,506,137 (59.4%)",
-    "no": "3,083,201 (40.6%)",
-    "asOf": "Semi-official count, Secretary of State, as of Nov. 4, 2026, 6:27 a.m. Not yet certified."
+    "yes": "7,918,653 (61.2%)",
+    "no": "5,016,159 (38.8%)",
+    "asOf": "Official count, Statement of Vote, certified by the Secretary of State Dec. 11, 2026."
    },
    "sources": [
     {
@@ -34,8 +34,8 @@
      "href": "https://vig.cdn.sos.ca.gov/2026/general/pdf/prop1.pdf"
     },
     {
-     "label": "Secretary of State: statewide results",
-     "href": "https://electionresults.sos.ca.gov/returns/ballot-measures"
+     "label": "Secretary of State: official declaration of the vote (PDF)",
+     "href": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/92-official-dec-vote-results-bm.pdf"
     }
    ]
   },
@@ -53,9 +53,9 @@
    "why": "A demand-side program tied to new construction: it applies only to newly built homes, so its reach depends on the for-sale product being built.",
    "result": {
     "passed": true,
-    "yes": "4,605,289 (61.0%)",
-    "no": "2,945,686 (39.0%)",
-    "asOf": "Semi-official count, Secretary of State, as of Nov. 4, 2026, 6:27 a.m. Not yet certified."
+    "yes": "8,048,229 (62.6%)",
+    "no": "4,815,025 (37.4%)",
+    "asOf": "Official count, Statement of Vote, certified by the Secretary of State Dec. 11, 2026."
    },
    "sources": [
     {
@@ -67,8 +67,8 @@
      "href": "https://lao.ca.gov/BallotAnalysis/Proposition?number=37&year=2026"
     },
     {
-     "label": "Secretary of State: statewide results",
-     "href": "https://electionresults.sos.ca.gov/returns/ballot-measures"
+     "label": "Secretary of State: official declaration of the vote (PDF)",
+     "href": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/92-official-dec-vote-results-bm.pdf"
     }
    ]
   },
@@ -83,9 +83,9 @@
    "why": "Deadlines on CEQA review and litigation change the schedule risk that entitlement and financing timelines are built around.",
    "result": {
     "passed": false,
-    "yes": "3,437,913 (45.9%)",
-    "no": "4,049,840 (54.1%)",
-    "asOf": "Semi-official count, Secretary of State, as of Nov. 4, 2026, 6:27 a.m. Not yet certified."
+    "yes": "5,545,780 (43.5%)",
+    "no": "7,200,393 (56.5%)",
+    "asOf": "Official count, Statement of Vote, certified by the Secretary of State Dec. 11, 2026."
    },
    "sources": [
     {
@@ -97,8 +97,8 @@
      "href": "https://lao.ca.gov/BallotAnalysis/Proposition?number=45&year=2026"
     },
     {
-     "label": "Secretary of State: statewide results",
-     "href": "https://electionresults.sos.ca.gov/returns/ballot-measures"
+     "label": "Secretary of State: official declaration of the vote (PDF)",
+     "href": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/92-official-dec-vote-results-bm.pdf"
     }
    ]
   }
